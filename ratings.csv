@@ -1,0 +1,4 @@
+rating_id,customer_id,restaurant_id,rating,review_text
+1,1,1,5,Amazing taste!
+2,2,2,4,Good service
+3,3,3,4,Nice food
